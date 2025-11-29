@@ -60,7 +60,7 @@ function SortablePanel({ panel, isOpen, onClose, isLast }: SortablePanelProps) {
 
   const style = {
     transform: CSS.Transform.toString(transform),
-    transition: transition || "transform 300ms cubic-bezier(0.25, 1, 0.5, 1)",
+    transition: transition,
   };
 
   if (!isOpen) return null;
@@ -203,7 +203,7 @@ export default function Home() {
     : null;
 
   return (
-    <div className="h-screen w-screen flex bg-neutral-50 font-sans overflow-hidden">
+    <div className="h-screen w-screen flex bg-neutral-50 overflow-hidden">
       <div
         className="
           w-16 flex-shrink-0
